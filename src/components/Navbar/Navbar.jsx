@@ -12,7 +12,6 @@ export default function Navbar() {
           <span>Valune<span className="brand-accent">X</span></span>
         </a>
 
-        {/* Desktop Menu */}
         <div className="nav-actions hidden md:flex items-center gap-4 text-sm font-medium">
           <a
             href="https://github.com/amitkumarpatra99"
