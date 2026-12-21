@@ -33,7 +33,6 @@ export default function Navbar() {
           </a>
         </div>
 
-        {/* Mobile Menu Toggle */}
         <button
           className="menu-toggle md:hidden p-2 rounded-lg"
           onClick={() => setOpen(!open)}
