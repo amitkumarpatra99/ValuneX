@@ -43,7 +43,6 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Dropdown Menu */}
       {open && (
         <div className="mobile-menu md:hidden absolute top-full left-0 w-full">
           <div className="flex flex-col p-6 gap-3">
