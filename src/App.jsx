@@ -113,7 +113,7 @@ export default function App() {
             </div>
 
             <aside className="converter-panel order-1 md:order-2 p-5 sm:p-6 rounded-3xl bg-white/10 backdrop-blur-xl border border-white/10 shadow-2xl flex flex-col gap-5 sm:gap-6 relative z-20">
-              
+
               <div className="flex justify-between items-center border-b border-white/10 pb-4">
                 <div>
                   <div className="converter-kicker">Currency converter</div>
@@ -203,14 +203,14 @@ export default function App() {
 
         {/* --- FOOTER --- */}
         <footer className="site-footer w-full py-8 mt-12 border-t border-white/5 text-center text-slate-400 text-sm relative z-10">
-           <div className="container mx-auto px-6">
-             <p className="mb-2">
-               Made with ❤️ by <span className="text-purple-400 font-bold bg-white/5 px-2 py-0.5 rounded-md">MR PATRA</span>
-             </p>
-             <p className="text-xs text-slate-500">
-               © {new Date().getFullYear()} All Rights Reserved.
-             </p>
-           </div>
+          <div className="container mx-auto px-6">
+            <p className="mb-2">
+              Made with ❤️ by <span className="text-purple-400 font-bold bg-white/5 px-2 py-0.5 rounded-md">MR PATRA</span>
+            </p>
+            <p className="text-xs text-slate-500">
+              © {new Date().getFullYear()} All Rights Reserved.
+            </p>
+          </div>
         </footer>
 
       </div>
@@ -267,7 +267,7 @@ export default function App() {
               </div>
             </div>
 
-            {/* Currency List   */}
+            {/* Currency List */}
             <div className="flex-1 overflow-y-auto p-2 sm:p-2.5 space-y-1 custom-scrollbar">
               {filteredCurrencies.map((c) => {
                 const isSelected = c.code === (modalType === "from" ? from : to);
@@ -276,11 +276,10 @@ export default function App() {
                   <button
                     key={c.code}
                     onClick={() => selectCurrency(c.code)}
-                    className={`currency-option flex items-center gap-3.5 p-2.5 sm:p-3 rounded-xl cursor-pointer transition-all border w-full text-left ${
-                      isSelected
+                    className={`currency-option flex items-center gap-3.5 p-2.5 sm:p-3 rounded-xl cursor-pointer transition-all border w-full text-left ${isSelected
                         ? "bg-[#eaf5ee] border-[#b8dfc7]"
                         : "bg-white border-transparent hover:bg-[#f3f7f4] hover:border-[#e3ece5]"
-                    }`}
+                      }`}
                   >
                     <img
                       src={getFlag(c.code)}
