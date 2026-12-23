@@ -267,7 +267,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Currency List */}
             <div className="flex-1 overflow-y-auto p-2 sm:p-2.5 space-y-1 custom-scrollbar">
               {filteredCurrencies.map((c) => {
                 const isSelected = c.code === (modalType === "from" ? from : to);
