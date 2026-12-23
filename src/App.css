@@ -120,6 +120,12 @@
   max-width: 1120px;
   gap: clamp(2rem, 5vw, 5.25rem);
   align-items: center;
+  min-width: 0;
+}
+
+.hero-panel,
+.converter-panel {
+  min-width: 0;
 }
 
 .hero-panel {
@@ -602,6 +608,53 @@
   .app-shell::before {
     top: 5rem;
     right: -6rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .app-layout {
+    max-width: 40rem;
+    gap: 1.5rem;
+  }
+
+  .hero-panel {
+    min-height: auto;
+    padding: 1rem 0.5rem 0;
+  }
+
+  .hero-title {
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+  }
+
+  .hero-description {
+    margin: 1rem 0 1.5rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .converter-panel {
+    padding: 1rem 0.75rem;
+  }
+
+  .converter-panel > div:first-child {
+    gap: 0.5rem;
+  }
+
+  .feature-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .currency-modal {
+    max-height: calc(100dvh - 1rem);
+    border-radius: 18px;
+  }
+
+  .currency-option > div,
+  .currency-option > div > div,
+  .currency-modal input {
+    min-width: 0;
   }
 }
 
