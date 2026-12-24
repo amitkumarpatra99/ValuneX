@@ -65,7 +65,7 @@ export default function Navbar() {
               onClick={() => setOpen(false)}
             >
               <FaCode className="text-xl" />
-              Meet the developer
+              Developer
             </a>
           </div>
         </div>
