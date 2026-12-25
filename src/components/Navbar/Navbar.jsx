@@ -58,7 +58,7 @@ export default function Navbar() {
             </a>
 
             <a
-              href="https://mrpatra.vercel.app/"
+              href="https://mrpatra.site/"
               target="_blank"
               rel="noopener noreferrer"
               className="nav-cta mobile-nav-link flex items-center justify-center gap-3 px-4 py-3 rounded-xl"
