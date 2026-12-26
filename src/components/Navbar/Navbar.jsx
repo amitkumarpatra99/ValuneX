@@ -23,7 +23,7 @@ export default function Navbar() {
             <span>GitHub</span>
           </a>
           <a
-            href="https://mrpatra.site/"
+            href="https://mrpatra.site./"
             target="_blank"
             rel="noopener noreferrer"
             className="nav-cta flex items-center gap-2 px-5 py-2.5 rounded-full"
